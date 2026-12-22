@@ -1,4 +1,4 @@
-const express = require("express");
+﻿const express = require("express");
 const router = express.Router();
 const Investor = require("../models/Investor");
 const authMiddleware = require("../middleware/authMiddleware");
@@ -10,7 +10,7 @@ const {
     getReceivedRequests,
     acceptRequest,
     rejectRequest
-} = require("../controllers/investmentController");
+} = require("../controllers/InvestmentController");
 
 router.post(
     "/request",

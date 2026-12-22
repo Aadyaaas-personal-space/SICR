@@ -1,4 +1,4 @@
-const express = require("express");
+﻿const express = require("express");
 const router = express.Router();
 const authMiddleware = require("../middleware/authMiddleware");
 const Entrepreneur = require("../models/Entrepreneur");
@@ -10,7 +10,7 @@ const {
     deleteStartup,
     exploreStartups,
     getStartupById
-} = require("../controllers/startupController");
+} = require("../controllers/StartupController");
 
 // Entrepreneur creates startup
 router.post(
