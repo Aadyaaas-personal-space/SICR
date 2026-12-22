@@ -43,7 +43,7 @@ const TBridgeRegister = () => {
             setLoading(true);
 
             const response = await fetch(
-                "http://localhost:5000/api/tbridge/register",
+                `${import.meta.env.VITE_API_URL || "http://localhost:5000"}/api/tbridge/register`,
                 {
                     method: "POST",
                     headers: {
@@ -81,7 +81,7 @@ const TBridgeRegister = () => {
             );
 
             await fetch(
-                "http://localhost:5000/api/tbridge/otp/send-otp",
+                `${import.meta.env.VITE_API_URL || "http://localhost:5000"}/api/tbridge/otp/send-otp`,
                 {
                     method: "POST",
                     headers: {

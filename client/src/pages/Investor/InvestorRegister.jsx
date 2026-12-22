@@ -2,7 +2,7 @@ import React, { useState } from "react";
 import { useNavigate, Link } from "react-router-dom";
 import "../../styles/Investor/InvestorAuth.css";
 
-const API_URL = "http://localhost:5000/api/investor-funder";
+const API_URL = `${import.meta.env.VITE_API_URL || "http://localhost:5000"}/api/investor-funder`;
 
 const InvestorRegister = () => {
     const navigate = useNavigate();

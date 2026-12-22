@@ -2,7 +2,7 @@
 import { useEffect, useMemo, useState } from "react";
 import "./CareerRoadmap.css";
 
-const API_URL = "http://localhost:5000/api/roadmap";
+const API_URL = `${import.meta.env.VITE_API_URL || "http://localhost:5000"}/api/roadmap`;
 
 function CareerRoadmap() {
     const [careers, setCareers] = useState([]);

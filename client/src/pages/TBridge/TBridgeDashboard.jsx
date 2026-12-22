@@ -26,7 +26,7 @@ const TBridgeDashboard = () => {
         }
 
         fetch(
-            "http://localhost:5000/api/tbridge/dashboard",
+            `${import.meta.env.VITE_API_URL || "http://localhost:5000"}/api/tbridge/dashboard`,
             {
                 headers: {
                     Authorization:

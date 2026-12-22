@@ -1,7 +1,7 @@
 import { getAuthToken } from "../utils/authIdentity";
 
 const API_BASE_URL =
-    "http://localhost:5000/api/notifications";
+    `${import.meta.env.VITE_API_URL || "http://localhost:5000"}/api/notifications`;
 
 const getAuthHeaders = (type) => {
     const token = getAuthToken(type);

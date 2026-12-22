@@ -120,7 +120,7 @@ const TBridgeEcosystemQuestions = () => {
                     of selected
                 ) {
                     await fetch(
-                        "http://localhost:5000/api/tbridge/ecosystems/join",
+                        `${import.meta.env.VITE_API_URL || "http://localhost:5000"}/api/tbridge/ecosystems/join`,
                         {
                             method: "POST",
                             headers: {
@@ -138,7 +138,7 @@ const TBridgeEcosystemQuestions = () => {
                     );
 
                     await fetch(
-                        "http://localhost:5000/api/tbridge/ecosystems/completion",
+                        `${import.meta.env.VITE_API_URL || "http://localhost:5000"}/api/tbridge/ecosystems/completion`,
                         {
                             method: "PATCH",
                             headers: {

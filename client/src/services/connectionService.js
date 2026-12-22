@@ -1,6 +1,6 @@
 import { getAuthToken } from "../utils/authIdentity";
 
-const API_BASE_URL = "http://localhost:5000/api/connections";
+const API_BASE_URL = `${import.meta.env.VITE_API_URL || "http://localhost:5000"}/api/connections`;
 
 function getAuthHeaders(type) {
     const token = getAuthToken(type);

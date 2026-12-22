@@ -45,7 +45,7 @@ const TBridgeOTP = () => {
 
             const response =
                 await fetch(
-                    "http://localhost:5000/api/tbridge/otp/verify-otp",
+                    `${import.meta.env.VITE_API_URL || "http://localhost:5000"}/api/tbridge/otp/verify-otp`,
                     {
                         method: "POST",
                         headers: {
@@ -95,7 +95,7 @@ const TBridgeOTP = () => {
 
             const response =
                 await fetch(
-                    "http://localhost:5000/api/tbridge/otp/send-otp",
+                    `${import.meta.env.VITE_API_URL || "http://localhost:5000"}/api/tbridge/otp/send-otp`,
                     {
                         method: "POST",
                         headers: {

@@ -3,7 +3,7 @@ import { useNavigate } from "react-router-dom";
 import "../../styles/Investor/InvestorAuth.css";
 
 const API_URL =
-    "http://localhost:5000/api/investor-funder";
+    `${import.meta.env.VITE_API_URL || "http://localhost:5000"}/api/investor-funder`;
 
 const InvestorOTP = () => {
     const navigate = useNavigate();
